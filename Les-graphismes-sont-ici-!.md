@@ -20,12 +20,13 @@
 ![](http://img110.xooimage.com/files/e/9/b/sans-titre-5348bec.png) (Fleur géante trouvée sur le net, éditée par moi, puis recolorée par NewLink. Petite fleur créée par moi, puis recolorée par NewLink)
 ![](http://img110.xooimage.com/files/0/e/1/sans-titre-5348c06.png) (revue par Olivier)
 <br><br>
+
 ## **Ici, les graphismes qui ne sont pas de moi, mais qui pourront servir**
 <br>
-[Bloc de Glace](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93739/)
+♪ [Bloc de Glace](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93739/)
 <br>
-[Maléficio](https://www.spriters-resource.com/fullview/65946/)
+♪ [Maléficio](https://www.spriters-resource.com/fullview/65946/)
 <br>
-[Divers ennemis (Cheep Cheep ...)](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/94335/)
+♪ [Divers ennemis (Cheep Cheep ...)](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/94335/)
 <br>
-[Thwomp et autre](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93751/)
+♪ [Thwomp et autre](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93751/)
