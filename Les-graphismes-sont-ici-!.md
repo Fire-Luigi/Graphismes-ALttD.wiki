@@ -16,6 +16,7 @@
 
 ## **Ici, les graphismes fais en collaboration avec quelqu'un d'autre**
 <br>
+
 ![](http://img110.xooimage.com/files/f/7/a/sans-titre-5348bd9.png) (édité par NewLink)
 ![](http://img110.xooimage.com/files/e/9/b/sans-titre-5348bec.png) (Fleur géante trouvée sur le net, éditée par moi, puis recolorée par NewLink. Petite fleur créée par moi, puis recolorée par NewLink)
 ![](http://img110.xooimage.com/files/0/e/1/sans-titre-5348c06.png) (revue par Olivier)
