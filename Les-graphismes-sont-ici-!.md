@@ -23,10 +23,10 @@
 
 ## **Ici, les graphismes qui ne sont pas de moi, mais qui pourront servir**
 <br>
-♪ [Bloc de Glace](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93739/)
+[Bloc de Glace](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93739/)
 <br>
-♪ [Maléficio](https://www.spriters-resource.com/fullview/65946/)
+[Maléficio](https://www.spriters-resource.com/fullview/65946/)
 <br>
-♪ [Divers ennemis (Cheep Cheep ...)](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/94335/)
+[Divers ennemis (Cheep Cheep ...)](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/94335/)
 <br>
-♪ [Thwomp et autre](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93751/)
+[Thwomp et autre](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93751/)
