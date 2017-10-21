@@ -27,10 +27,14 @@
 ♪ [Bloc de Glace](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93739/)
 <br>
 
-[Maléficio](https://www.spriters-resource.com/fullview/65946/)
+♪ [Maléficio](https://www.spriters-resource.com/fullview/65946/)
 <br>
 
 ♪ [Divers ennemis (Cheep Cheep ...)](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/94335/)
 <br>
 
 ♪ [Thwomp et autre](https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/sheet/93751/)
+
+♪ [Plateforme qui s'abaisse](http://img110.xooimage.com/files/7/c/f/sans-titre-5348c32.png)
+
+♪ [Bloup et autres](https://mfgg.net/index.php?act=resdb&param=03&c=1&id=26091)
